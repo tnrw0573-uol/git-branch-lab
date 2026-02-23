@@ -1,1 +1,5 @@
+Work on Branch A
+
 Work on Branch B
+
+This text has been added manually to merge.
